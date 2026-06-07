@@ -11,8 +11,9 @@ A comprehensive NLP system for analyzing news articles including:
 __version__ = "1.0.0"
 __author__ = "mohaabdulla"
 __all__ = [
-    "scrapper_news",
+    "scraper_news",
     "entity_detector",
+    "text_processing",
     "topic_classifier",
     "sentiment_analyzer",
     "scandal_detector",

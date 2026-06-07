@@ -1,0 +1,14 @@
+NLP Processing Summary
+======================
+
+Total Articles Processed: 300
+Unique URLs: 300
+Average Sentiment: 0.0102
+Top 10 Scandal Flags: 10
+
+Topic Distribution:
+  Business: 126
+  Politics: 86
+  Entertainment: 56
+  Tech: 26
+  Sport: 6
